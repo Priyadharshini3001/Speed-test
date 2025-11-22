@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pro Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lottie Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.7.4/lottie.min.js"></script>
+</head>
+<body>
+
+<div class="hero-bg"></div>
+
+<div class="container">
+
+    <h1 class="heading">Pro Typing Speed Test</h1>
+
+    <div class="card">
+
+        <div class="level-row">
+            <label>Select Level</label>
+            <select id="level">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+            <button onclick="startTest()" class="start-btn">Start</button>
+        </div>
+
+        <div id="progressBar"></div>
+
+        <p id="displayText" class="display"></p>
+
+        <textarea id="typingBox" disabled placeholder="Type here..."></textarea>
+
+        <button id="finishBtn" onclick="finishTest()" disabled class="finish-btn">Finish</button>
+
+        <div id="stats"></div>
+
+    </div>
+</div>
+
+<!-- Motivation Popup -->
+<div id="popup">
+    <div class="popup-content">
+        <div id="lottieAnim" class="lottie"></div>
+        <h2 id="popupText"></h2>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
